@@ -1,0 +1,1 @@
+- [PHP binary on Replit](php-replit-path.md) — nix-env PHP path disappears after env resets; start.sh must search dynamically.
