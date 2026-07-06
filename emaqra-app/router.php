@@ -4,6 +4,10 @@
  * Strips /emaqra prefix so the app works identically to XAMPP htdocs/emaqra/
  */
 
+// Suppress notices/warnings — they break HTML output in the browser
+error_reporting(E_ERROR | E_PARSE);
+ini_set('display_errors', '0');
+
 $uri     = urldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH));
 $docroot = __DIR__ . '/htdocs';
 
